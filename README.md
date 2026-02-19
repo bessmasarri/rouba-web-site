@@ -14,6 +14,11 @@ Believing that the betterment of society begins with the preparation of women, t
 
 The project aims to provide a supportive environment and meaningful content to help build a balanced personality for young women, focusing on intellectual and spiritual growth to empower them to play an effective role in society.
 
+## 📱 Social Media / مواقع التواصل الاجتماعي
+
+-   **Instagram:** [rouba.enoufous](https://www.instagram.com/rouba.enoufous/)
+-   **Telegram:** [roubaenoufous](https://t.me/roubaenoufous)
+
 ## 🤝 Collaboration / التعاون
 
 ### English
